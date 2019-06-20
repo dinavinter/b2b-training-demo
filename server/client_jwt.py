@@ -1,5 +1,6 @@
 # pip install jwt requests
 import jwt
+import os
 import requests
 import time
 
@@ -16,7 +17,7 @@ def create_client_jwt(client_id, client_secret):
     
 def main():
     CLIENT_ID = "OvHHZLi5dcoVQP3iR60e2LHTUPuFPxJ8"
-    CLIENT_SECRET = ""
+    CLIENT_SECRET = os.environ.get("CLIENT_SECRET", "")
     API_KEY = "3_kkSKeD-UGbjbWrnnXD1nl7xOsitRcHhjUGlYNzVTH3wFLddMDnNXPVARspAdJ5O6"
 
     UID = "a46c64b44c4a4611ad6e35f5b644014f"
