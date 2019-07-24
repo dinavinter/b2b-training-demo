@@ -46,7 +46,6 @@ function load_default(){
     set_default("domain", "us1");
     set_default("api_key", "3_OnQvOXVIpn97YPJP6MYSMHLtYjuX0cusTWBfnm2PWJiO959CQOyMdJECTJJpwl3K");
     set_default("client_id","0evun2M3mvCW6uuuIMIVBc8JYEIt2wCd" );
-    set_default("client_secret","");
     set_default("plainId","us1api.b2b-gigya.com");
     set_default("portal","V8DP1YJFD2TCAHYF02SX");
     

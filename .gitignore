@@ -384,3 +384,9 @@ fabric.properties
 # Editor-based Rest Client
 .idea/httpRequests
 
+
+.env
+
+.env.*
+
+.github/logs/
